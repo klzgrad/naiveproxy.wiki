@@ -48,7 +48,7 @@ You can also use NaiveProxy as the forward proxy: `nohup ./naive --listen=http:/
 
 ## Set up HAProxy
 
-`apt install haproxy` on server. (Make sure it is 1.8.15+ or 1.9+.)
+`apt install haproxy` on server. (Make sure it is a tested version listed in https://github.com/klzgrad/naiveproxy/issues/801)
 
 Append the following to `/etc/haproxy/haproxy.cfg`:
 
